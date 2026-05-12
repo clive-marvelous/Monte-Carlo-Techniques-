@@ -39,7 +39,7 @@ This project applies Monte Carlo simulation to thermal neutron transport through
 |----------|-----------------------|-------------------------------|-----------|
 | Water    | 0.289                 | ~2                            | Excellent shield — hydrogen mass closely matched to neutron, maximising energy transfer per collision |
 | Lead     | 2.664                 | ~11                           | Moderate shield — dense but heavy nuclei transfer little energy per collision |
-| Graphite | 2.517                 | ~25                           | Poor shield, effective moderator — negligible absorption allows neutrons to scatter many times |
+| Graphite | 2.517                 | ~30                           | Poor shield, effective moderator — negligible absorption allows neutrons to scatter many times |
 
 ---
 

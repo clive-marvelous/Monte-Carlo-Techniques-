@@ -165,7 +165,7 @@ Weighted log-linear fits to transmission rate vs L yielded:
 |----------|------------|
 | Water    | ~2         |
 | Lead     | ~11        |
-| Graphite | ~25        |
+| Graphite | ~30        |
 
 Water's short attenuation length is primarily a consequence of hydrogen's large scattering cross-section and near-equal mass to the neutron. Lead's dense but heavy nuclei slow neutrons inefficiently. Graphite's very low absorption makes it an ideal neutron moderator but a poor shield.
 
